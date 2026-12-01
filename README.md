@@ -1158,7 +1158,7 @@ A collection of design assets, interface libraries, and tools for web developmen
 | Website | Description |
 | --- | --- |
 | [TinyPNG](<https://tinypng.com/>) | Compress PNG, JPEG, and WebP images for web delivery. |
-| [CompressFly](<https://compressfly.com/compress-image>) | Compress JPG, PNG, WebP, TIFF, and SVG images in the browser. |
+| [CompressFly](https://compressfly.com/compress-image) | Batch-compress JPG, PNG, WebP, and GIF images locally in the browser with no uploads. |
 | [Optimizilla](<https://imagecompressor.com/>) | Compress batches of images with adjustable quality settings. |
 | [Compressor.io](<https://compressor.io/>) | Optimize image file sizes through an online compressor. |
 | [HiCompress](<https://hicompress.com/compress-image>) | Batch-compress JPG, PNG, GIF, and WebP images online. |
@@ -1192,7 +1192,7 @@ A collection of design assets, interface libraries, and tools for web developmen
 | Website | Description |
 | --- | --- |
 | [CloudConvert](<https://cloudconvert.com/image-converter>) | Online image conversion with support for a wide range of formats. |
-| [CompressFly](<https://compressfly.com/convert-image>) | Convert image files between formats with an online tool. |
+| [CompressFly](https://compressfly.com/convert-image) | Batch-convert folders of JPG, PNG, WebP, AVIF, HEIC, and RAW images locally with no uploads. |
 | [Convertio](<https://convertio.co/image-converter/>) | Convert JPG, PNG, WebP, TIFF, and other image formats online. |
 | [HiCompress](<https://hicompress.com/convert>) | Batch-convert PNG, WebP, HEIC, and RAW images to JPG. |
 | [iLoveIMG](<https://www.iloveimg.com/convert-to-jpg>) | Batch-convert PNG, GIF, WebP, HEIC, and RAW images to JPG. |
@@ -1295,7 +1295,7 @@ A collection of design assets, interface libraries, and tools for web developmen
 | [Figpeek](<https://figpeek.vercel.app/>) | Browse and preview interface-design resources. |
 | [Image Extractor](<https://extract.pics/>) | Extract image links and assets from website pages. |
 | [Vertopal](<https://www.vertopal.com/>) | Convert files between document, image, and other formats. |
-| [CompressFly GIF Maker](<https://compressfly.com/gif-tools/gif-maker>) | Create animated GIFs with an online GIF maker. |
+| [CompressFly GIF Maker](https://compressfly.com/gif-tools/gif-maker) | Create animated GIFs from up to 500 images locally with custom frame timing and no uploads. |
 | [Devhints.io](<https://devhints.io/>) | Quick-reference cheat sheets for programming tools and languages. |
 | [The Web Toolbox](<https://thewebtoolbox.cc/>) | A curated directory of development and design utilities. |
 | [WebDevTrick](<https://webdevtrick.com/>) | Web-development examples, tutorials, and code snippets. |
